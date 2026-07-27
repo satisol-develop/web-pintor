@@ -1,0 +1,258 @@
+[
+  {
+    "id": "painting-01",
+    "title": {
+      "eu": "Sunset on the Coast",
+      "es": "Sunset on the Coast",
+      "en": "Sunset on the Coast",
+      "fr": "Sunset on the Coast"
+    },
+    "description": {
+      "eu": "Oil on canvas. Coastal landscape bathed in the warm light of sunset.",
+      "es": "Oil on canvas. Coastal landscape bathed in the warm light of sunset.",
+      "en": "Oil on canvas. Coastal landscape bathed in the warm light of sunset.",
+      "fr": "Oil on canvas. Coastal landscape bathed in the warm light of sunset."
+    },
+    "year": 2024,
+    "category": "Landscape",
+    "technique": "Oil on canvas",
+    "dimensions": "100x80 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=800&q=80",
+    "status": "available",
+    "wallapopUrl": "https://es.wallapop.com/item/example-123"
+  },
+  {
+    "id": "painting-02",
+    "title": {
+      "eu": "Blue Silence",
+      "es": "Blue Silence",
+      "en": "Blue Silence",
+      "fr": "Blue Silence"
+    },
+    "description": {
+      "eu": "Lyrical abstraction with a harmonious palette of blues and whites.",
+      "es": "Lyrical abstraction with a harmonious palette of blues and whites.",
+      "en": "Lyrical abstraction with a harmonious palette of blues and whites.",
+      "fr": "Lyrical abstraction with a harmonious palette of blues and whites."
+    },
+    "year": 2024,
+    "category": "Abstract",
+    "technique": "Oil on canvas",
+    "dimensions": "120x90 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1549490349-8643362247b5?w=800&q=80",
+    "status": "available"
+  },
+  {
+    "id": "painting-03",
+    "title": {
+      "eu": "The Gaze",
+      "es": "The Gaze",
+      "en": "The Gaze",
+      "fr": "The Gaze"
+    },
+    "description": {
+      "eu": "Intimate portrait highlighting the power of the gaze.",
+      "es": "Intimate portrait highlighting the power of the gaze.",
+      "en": "Intimate portrait highlighting the power of the gaze.",
+      "fr": "Intimate portrait highlighting the power of the gaze."
+    },
+    "year": 2023,
+    "category": "Portrait",
+    "technique": "Oil on canvas",
+    "dimensions": "80x60 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80",
+    "status": "private"
+  },
+  {
+    "id": "painting-04",
+    "title": {
+      "eu": "Forest Path",
+      "es": "Forest Path",
+      "en": "Forest Path",
+      "fr": "Forest Path"
+    },
+    "description": {
+      "eu": "Path inside a forest with a play of light and shadow.",
+      "es": "Path inside a forest with a play of light and shadow.",
+      "en": "Path inside a forest with a play of light and shadow.",
+      "fr": "Path inside a forest with a play of light and shadow."
+    },
+    "year": 2023,
+    "category": "Landscape",
+    "technique": "Watercolor",
+    "dimensions": "56x76 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+    "status": "available"
+  },
+  {
+    "id": "painting-05",
+    "title": {
+      "eu": "Clash of Emotions",
+      "es": "Clash of Emotions",
+      "en": "Clash of Emotions",
+      "fr": "Clash of Emotions"
+    },
+    "description": {
+      "eu": "Expressionist abstraction in oil and mixed media.",
+      "es": "Expressionist abstraction in oil and mixed media.",
+      "en": "Expressionist abstraction in oil and mixed media.",
+      "fr": "Expressionist abstraction in oil and mixed media."
+    },
+    "year": 2024,
+    "category": "Abstract",
+    "technique": "Mixed media",
+    "dimensions": "130x97 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&q=80",
+    "status": "available",
+    "wallapopUrl": "https://es.wallapop.com/item/example-456"
+  },
+  {
+    "id": "painting-06",
+    "title": {
+      "eu": "Sea and Sky",
+      "es": "Sea and Sky",
+      "en": "Sea and Sky",
+      "fr": "Sea and Sky"
+    },
+    "description": {
+      "eu": "Coastal landscape in watercolor where water and sky merge.",
+      "es": "Coastal landscape in watercolor where water and sky merge.",
+      "en": "Coastal landscape in watercolor where water and sky merge.",
+      "fr": "Coastal landscape in watercolor where water and sky merge."
+    },
+    "year": 2022,
+    "category": "Landscape",
+    "technique": "Watercolor",
+    "dimensions": "38x56 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800&q=80",
+    "status": "private"
+  },
+  {
+    "id": "painting-07",
+    "title": {
+      "eu": "Thoughts",
+      "es": "Thoughts",
+      "en": "Thoughts",
+      "fr": "Thoughts"
+    },
+    "description": {
+      "eu": "Intimate figurative portrait reflecting the depth of thought.",
+      "es": "Intimate figurative portrait reflecting the depth of thought.",
+      "en": "Intimate figurative portrait reflecting the depth of thought.",
+      "fr": "Intimate figurative portrait reflecting the depth of thought."
+    },
+    "year": 2023,
+    "category": "Portrait",
+    "technique": "Oil on canvas",
+    "dimensions": "100x81 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80",
+    "status": "available"
+  },
+  {
+    "id": "painting-08",
+    "title": {
+      "eu": "Chromatic Abstraction",
+      "es": "Chromatic Abstraction",
+      "en": "Chromatic Abstraction",
+      "fr": "Chromatic Abstraction"
+    },
+    "description": {
+      "eu": "Explosion of vibrant colors combining oil and acrylic.",
+      "es": "Explosion of vibrant colors combining oil and acrylic.",
+      "en": "Explosion of vibrant colors combining oil and acrylic.",
+      "fr": "Explosion of vibrant colors combining oil and acrylic."
+    },
+    "year": 2024,
+    "category": "Abstract",
+    "technique": "Oil and acrylic",
+    "dimensions": "150x120 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=800&q=80",
+    "status": "available",
+    "wallapopUrl": "https://es.wallapop.com/item/example-789"
+  },
+  {
+    "id": "painting-09",
+    "title": {
+      "eu": "Urban Night",
+      "es": "Urban Night",
+      "en": "Urban Night",
+      "fr": "Urban Night"
+    },
+    "description": {
+      "eu": "Nocturnal urban landscape contrasting artificial lights and shadows.",
+      "es": "Nocturnal urban landscape contrasting artificial lights and shadows.",
+      "en": "Nocturnal urban landscape contrasting artificial lights and shadows.",
+      "fr": "Nocturnal urban landscape contrasting artificial lights and shadows."
+    },
+    "year": 2022,
+    "category": "Landscape",
+    "technique": "Oil on canvas",
+    "dimensions": "90x70 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=800&q=80",
+    "status": "available"
+  },
+  {
+    "id": "painting-10",
+    "title": {
+      "eu": "Inner Landscape",
+      "es": "Inner Landscape",
+      "en": "Inner Landscape",
+      "fr": "Inner Landscape"
+    },
+    "description": {
+      "eu": "Lyrical abstraction representing an inner emotional landscape.",
+      "es": "Lyrical abstraction representing an inner emotional landscape.",
+      "en": "Lyrical abstraction representing an inner emotional landscape.",
+      "fr": "Lyrical abstraction representing an inner emotional landscape."
+    },
+    "year": 2023,
+    "category": "Abstract",
+    "technique": "Watercolor",
+    "dimensions": "56x76 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800&q=80",
+    "status": "private"
+  },
+  {
+    "id": "painting-11",
+    "title": {
+      "eu": "Nude",
+      "es": "Nude",
+      "en": "Nude",
+      "fr": "Nude"
+    },
+    "description": {
+      "eu": "Nude bathed in natural light, highlighting the beauty of the body.",
+      "es": "Nude bathed in natural light, highlighting the beauty of the body.",
+      "en": "Nude bathed in natural light, highlighting the beauty of the body.",
+      "fr": "Nude bathed in natural light, highlighting the beauty of the body."
+    },
+    "year": 2024,
+    "category": "Portrait",
+    "technique": "Oil on canvas",
+    "dimensions": "100x73 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80",
+    "status": "available"
+  },
+  {
+    "id": "painting-12",
+    "title": {
+      "eu": "Creation",
+      "es": "Creation",
+      "en": "Creation",
+      "fr": "Creation"
+    },
+    "description": {
+      "eu": "Organic abstraction combining oil and charcoal.",
+      "es": "Organic abstraction combining oil and charcoal.",
+      "en": "Organic abstraction combining oil and charcoal.",
+      "fr": "Organic abstraction combining oil and charcoal."
+    },
+    "year": 2023,
+    "category": "Abstract",
+    "technique": "Oil and charcoal",
+    "dimensions": "120x100 cm",
+    "imageUrl": "https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=800&q=80",
+    "status": "available",
+    "wallapopUrl": "https://es.wallapop.com/item/example-012"
+  }
+]

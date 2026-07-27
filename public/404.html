@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mikel Artetxe</title>
+  <style>
+    body {
+      margin: 0;
+      background: #fcfcfc;
+      color: #111111;
+      font-family: system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 1rem;
+    }
+    h1 { font-family: Georgia, serif; font-weight: 400; font-size: 1.5rem; }
+    p { color: #666; }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Mikel Artetxe</h1>
+    <p>Redirecting&hellip;</p>
+  </div>
+  <script>
+    (function () {
+      var segment = window.location.pathname.replace(/^\/web-pintor\/?/, '');
+      var hashRoute = segment ? '#/' + segment : '#/';
+      window.location.replace(
+        window.location.origin + '/web-pintor/' + hashRoute
+      );
+    })();
+  </script>
+</body>
+</html>

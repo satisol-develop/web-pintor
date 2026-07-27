@@ -1,0 +1,208 @@
+=========================================================
+  DEPLOY A GITHUB PAGES — Mikel Artetxe Portfolio
+=========================================================
+
+
+1. PRE-REQUISITOS
+--------------------------------------------------------
+- Tener el repositorio subido a GitHub
+- El repo debe llamarse exactamente: web-pintor
+  (Si se llama distinto, cambiar base en vite.config.ts)
+
+
+2. CONFIGURACIÓN INICIAL (una sola vez)
+--------------------------------------------------------
+A) En GitHub, ir a:
+   Settings > Secrets and variables > Actions > Variables
+
+   Añadir estas VARIABLES (NO "Secrets", son públicas):
+
+   ─────────────────────────────────────────────────────
+   VITE_EMAILJS_SERVICE_ID
+   ─────────────────────────────────────────────────────
+   Dónde sacarlo:  EmailJS > Dashboard > Email Services
+                   > (tu servicio) > Service ID
+   Ejemplo:        service_abc123def
+
+   ─────────────────────────────────────────────────────
+   VITE_EMAILJS_TEMPLATE_ID
+   ─────────────────────────────────────────────────────
+   Dónde sacarlo:  EmailJS > Dashboard > Email Templates
+                   > (tu plantilla) > Template ID
+   Ejemplo:        template_xyz789
+
+   ─────────────────────────────────────────────────────
+   VITE_EMAILJS_PUBLIC_KEY
+   ─────────────────────────────────────────────────────
+   Dónde sacarlo:  EmailJS > Dashboard > Account > API Keys
+                   > Public Key
+   Ejemplo:        abcdefghijklmnop123456
+
+   ─────────────────────────────────────────────────────
+   VITE_RECAPTCHA_SITE_KEY
+   ─────────────────────────────────────────────────────
+   Dónde sacarlo:  https://www.google.com/recaptcha/admin
+                   > Crear sitio nuevo:
+                     - Tipo: reCAPTCHA v2
+                     - Widget: "I'm not a robot" (Checkbox)
+                     - Dominios: tusuario.github.io
+                   > Site Key (la primera, no la Secret Key)
+   Ejemplo:        6LcB_xxxAAAAAF9dG3RvPxxx_xxxx_xxxxx
+
+   ─────────────────────────────────────────────────────
+
+
+B) En GitHub, ir a:
+   Settings > Pages > Source
+   Seleccionar "GitHub Actions"
+
+
+3. EMAILJS — CREACIÓN DE CUENTA Y PLANTILLA (paso a paso)
+--------------------------------------------------------
+1. Ir a https://www.emailjs.com → "Sign Up" (gratis, 200 emails/mes)
+2. Confirmar email e iniciar sesión → Dashboard
+
+   ─── CONECTAR UN SERVICIO DE CORREO ───
+3. Ir a "Email Services" → "Add New Service"
+4. Elegir el proveedor (Gmail, Outlook, etc.)
+5. Conectar con tu cuenta de Google/Outlook:
+   - Se abrirá una ventana de Google para autorizar
+   - Aceptar permisos (solo envía emails en tu nombre)
+6. Una vez conectado, aparecerá en el listado con un
+   "Service ID" tipo: service_abc123def   ← GUARDARLO
+
+   ─── CREAR LA PLANTILLA DEL EMAIL ───
+7. Ir a "Email Templates" → "Create New Template"
+8. Pestaña "Content" (o "Design"), rellenar:
+
+   Subject (asunto):
+     New inquiry from {{from_name}} - {{subject}}
+
+   Body (cuerpo):
+     Name: {{from_name}}
+     Email: {{from_email}}
+     Phone: {{phone}}
+     Subject: {{subject}}
+     Message: {{message}}
+     Language: {{language}}
+
+9. Pestaña "Settings" → marcar "Enable reCAPTCHA verification"
+   (Esto hace que EmailJS valide el token de Google reCAPTCHA
+    antes de enviar el email. Sin esto, cualquiera podría
+    enviar spam desde tu formulario.)
+10. Guardar → "Save"
+11. Copiar el "Template ID" del listado: template_xyz789
+
+   ─── OBTENER LA API PUBLIC KEY ───
+12. Ir a "Account" > "API Keys"
+13. Copiar "Public Key": abcdefghijklmnop123456
+
+   ─── IMPORTANTE SOBRE SEGURIDAD ───
+   La Public Key es pública (va en el frontend).
+   No confundir con "Private Key" que NUNCA debe exponerse.
+   EmailJS está diseñado para que la Public Key vaya
+   en el código del navegador de forma segura.
+
+
+4. GOOGLE RECAPTCHA v2 — CREACIÓN (paso a paso)
+--------------------------------------------------------
+1. Ir a https://www.google.com/recaptcha/admin
+2. Iniciar sesión con tu cuenta de Google
+3. Click en el botón "+" o "Crear sitio"
+
+   ─── CONFIGURAR EL SITIO ───
+4. Label:          Mikel Artetxe Web (o cualquier nombre)
+5. Tipo:           reCAPTCHA v2
+6. Widget:         "I'm not a robot" Checkbox
+7. Dominios:       Añadir:
+                     - tusuario.github.io
+                   Si usas dominio propio:
+                     - tudominio.com
+                     - www.tudominio.com
+8. Aceptar términos y enviar
+
+   ─── OBTENER LAS CLAVES ───
+9. Te aparecerán dos claves:
+     Site Key:    6LcB_xxxAAAAAF9dG3RvPxxx_xxxx_xxxxx
+     Secret Key:  6LcB_xxxAAAAAN_xxxxxxxxxxxxxxxxxxxx
+   SITE KEY  → la usaremos en el frontend (pública)
+   SECRET KEY→ NUNCA compartir, la usa Google internamente
+
+   ─── INTEGRACIÓN CON EMAILJS ───
+   Cuando en el paso 3.9 activaste "reCAPTCHA verification",
+   EmailJS recibe automáticamente el token del frontend y lo
+   valida con Google. Si el usuario no pasa el check, el email
+   no se envía. Esto funciona sin que tengas que hacer nada extra.
+
+   ─── PROBAR LOCALMENTE ───
+   Para desarrollo local (localhost), añadir "localhost" y
+   "127.0.0.1" a la lista de dominios en reCAPTCHA admin.
+
+
+5. VARIABLES DE ENTORNO — RESUMEN
+--------------------------------------------------------
+Con todo creado, tienes que añadir 4 valores en GitHub:
+
+   Settings > Secrets and variables > Actions > Variables
+
+   VITE_EMAILJS_SERVICE_ID   → service_abc123def
+   VITE_EMAILJS_TEMPLATE_ID  → template_xyz789
+   VITE_EMAILJS_PUBLIC_KEY   → abcdefghijklmnop123456
+   VITE_RECAPTCHA_SITE_KEY   → 6LcB_xxxAAAAAF9dG3RvPxxx...
+
+   OPCIONAL: para probar en local, crea un archivo .env
+   en la raíz del proyecto con el mismo contenido:
+
+   VITE_EMAILJS_SERVICE_ID=service_abc123def
+   VITE_EMAILJS_TEMPLATE_ID=template_xyz789
+   VITE_EMAILJS_PUBLIC_KEY=abcdefghijklmnop123456
+   VITE_RECAPTCHA_SITE_KEY=6LcB_xxxAAAAAF9dG3RvPxxx...
+
+   NUNCA subas .env al repositorio (está en .gitignore).
+   Las variables de GitHub Actions solo se usan en el build.
+
+
+7. DESPLEGAR (cada vez que hagas cambios)
+--------------------------------------------------------
+   git add .
+   git commit -m "descripción del cambio"
+   git push
+
+   GitHub Actions ejecutará automáticamente
+   (.github/workflows/deploy.yml)
+   y publicará en:
+   https://tusuario.github.io/web-pintor/
+
+
+8. DESPLIEGUE MANUAL (sin GitHub Actions)
+--------------------------------------------------------
+   npm run build
+   Subir el contenido de la carpeta dist/ al branch gh-pages
+
+
+9. SI NO CONFIGURAS EMAILJS / RECAPTCHA (modo demo)
+--------------------------------------------------------
+El formulario de contacto mostrará un aviso naranja:
+"Contact form is in demo mode. Please email mikel@mikelartetxe.eus"
+El resto de la web funciona perfectamente sin estas claves.
+
+
+10. DESPUÉS DE CADA CAMBIO
+--------------------------------------------------------
+1. git add . / git commit / git push
+2. Esperar ~1 minuto
+3. Abrir https://tusuario.github.io/web-pintor/
+4. Si algo falla: GitHub > Actions > última ejecución > logs
+5. Si el CSS/JS no carga: comprobar que base en vite.config.ts
+   coincide con el nombre del repositorio
+
+
+11. POSIBLES ERRORES Y SOLUCIÓN
+--------------------------------------------------------
+"Formulario no envía"     → faltan VITE_EMAILJS_* variables
+"reCAPTCHA no aparece"    → falta VITE_RECAPTCHA_SITE_KEY
+                            o cookies no aceptadas
+"Página en blanco"        → npm run build ha fallado
+                            (revisar logs del Action)
+"404 en assets"           → el base path en vite.config.ts
+                            no coincide con el repo name
